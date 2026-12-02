@@ -1,0 +1,14 @@
+s-nail version v14.9.24.  Type `?' for help
+/var/spool/mail/admin: 4 messages 3 unread
+    1 lli-inf-vct01@llsuva  2026-12-02 07:56   27/2023  "Alarm alarm.HostConne"
+▸U  2 lli-inf-vct01@llsuva  2026-12-02 07:57   27/2188  "Alarm alarm.HostConne"
+ U  3 lli-inf-vct01@llsuva  2026-12-02 07:57   27/2166  "[Critical] Alarm alar"
+ U  4 lli-inf-vct01@llsuva  2026-12-02 07:57   27/2022  "Alarm alarm.HostConne"
+[-- Message  1 -- 27 lines, 2023 bytes --]:
+Date: Wed, 2 Dec 2026 07:56:29 +0100
+Message-Id: <202612020656.6B26uTIF4026317@lli-inf-vct01.llsuva.test>
+To: lladmin@llsuva.test
+From: lli-inf-vct01@llsuva.test
+Subject: Alarm alarm.HostConnectivityAlarm on Host lli-inf-esx02.llsuva.test
+
+Held 4 messages in /var/spool/mail/admin
