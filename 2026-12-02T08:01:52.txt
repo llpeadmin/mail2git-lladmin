@@ -1,0 +1,11 @@
+s-nail version v14.9.24.  Type `?' for help
+/var/spool/mail/admin: 1 message
+▸   1 lli-inf-vct01@llsuva  2026-12-02 07:57   27/2023  "Alarm alarm.HostConne"
+[-- Message  1 -- 27 lines, 2023 bytes --]:
+Date: Wed, 2 Dec 2026 07:57:02 +0100
+Message-Id: <202612020657.6B26v2I34026732@lli-inf-vct01.llsuva.test>
+To: lladmin@llsuva.test
+From: lli-inf-vct01@llsuva.test
+Subject: Alarm alarm.HostConnectivityAlarm on Host lli-inf-esx03.llsuva.test
+
+Held 1 message in /var/spool/mail/admin
