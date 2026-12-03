@@ -1,0 +1,12 @@
+s-nail version v14.9.24.  Type `?' for help
+/var/spool/mail/admin: 2 messages 1 unread
+    1 lli-inf-vct01@llsuva  2026-12-03 08:40   27/2088  "[Warning] Alarm alarm"
+▸U  2 lli-inf-vct01@llsuva  2026-12-03 08:49   27/2091  "[Critical] Alarm alar"
+[-- Message  1 -- 27 lines, 2088 bytes --]:
+Date: Thu, 3 Dec 2026 08:40:59 +0100
+Message-Id: <202612030740.6B37exro901067@lli-inf-vct01.llsuva.test>
+To: lladmin@llsuva.test
+From: lli-inf-vct01@llsuva.test
+Subject: [Warning] Alarm alarm.HostCPUUsageAlarm on Host lli-inf-esx02.llsuva.test
+
+Held 2 messages in /var/spool/mail/admin
