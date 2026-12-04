@@ -1,0 +1,11 @@
+s-nail version v14.9.24.  Type `?' for help
+/var/spool/mail/admin: 1 message
+▸   1 lli-inf-vct01@llsuva  2026-12-04 10:02   27/1964  "Alarm alarm.HealthSta"
+[-- Message  1 -- 27 lines, 1964 bytes --]:
+Date: Fri, 4 Dec 2026 10:02:45 +0100
+Message-Id: <202612040902.6B492j8D022232@lli-inf-vct01.llsuva.test>
+To: lladmin@llsuva.test
+From: lli-inf-vct01@llsuva.test
+Subject: Alarm alarm.HealthStatusChangedAlarm on Folder Datacenters
+
+Held 1 message in /var/spool/mail/admin
