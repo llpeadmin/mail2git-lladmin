@@ -1,0 +1,11 @@
+s-nail version v14.9.24.  Type `?' for help
+/var/spool/mail/admin: 1 message
+▸   1 lli-inf-vct01@llsuva  2026-12-21 11:03   27/2087  "[Normal] Alarm alarm."
+[-- Message  1 -- 27 lines, 2087 bytes --]:
+Date: Mon, 21 Dec 2026 11:03:05 +0100
+Message-Id: <202612211003.6BLA35SR867028@lli-inf-vct01.llsuva.test>
+To: lladmin@llsuva.test
+From: lli-inf-vct01@llsuva.test
+Subject: [Normal] Alarm alarm.HostCPUUsageAlarm on Host lli-inf-esx02.llsuva.test
+
+Held 1 message in /var/spool/mail/admin
