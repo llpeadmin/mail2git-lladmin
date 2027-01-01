@@ -1,0 +1,15 @@
+s-nail version v14.9.24.  Type `?' for help
+/var/spool/mail/admin: 2 messages 1 unread
+    1 admin@lli-inf-lin03.  2027-01-01 12:15   23/1072  "Mail from gitsave    "
+▸U  2 admin@lli-inf-lin03.  2027-01-01 12:15   23/1071  "Mail from gitsave    "
+[-- Message  1 -- 23 lines, 1072 bytes --]:
+Date: Fri, 01 Jan 2027 12:15:01 +0100
+To: lladmin@llsuva.test
+Subject: Mail from gitsave
+Message-Id: <20270101111501.D42B82093F86@lli-inf-lin03.llsuva.test>
+From: admin@lli-inf-lin03.llsuva.test
+
+*** 20270101T1215 - ERROR rm -rf /app/lib/backup/git_lli-inf/20261227T2215 ***
+
+
+Held 2 messages in /var/spool/mail/admin
